@@ -4,13 +4,13 @@
 
 ## Selected work
 
-### 01 · [SplitFlow](https://github.com/syahmiharith/splitflow)
+### 01 · [SplitFlow](https://zsyahmi.dev/work/splitflow)
 
-Agree on shared costs before anyone pays. Changed shares require reconfirmation.
+A conversational personal finance assistant built with Next.js, TypeScript and Supabase.
 
-[Readiness regressions](https://github.com/syahmiharith/splitflow/commit/929425f9242f78ff357c054bf807a614424d92b0) cover claimed and disputed payments. Interactive prototype; no real money moves.
+OpenAI interprets requests. TypeScript calculates the effect on balances, and users review proposed changes in chat. I tested duplicate statement imports, refunds and recovery after an interrupted review.
 
-[Try demo](https://splitflow-xi.vercel.app/) · [Read case study](https://zsyahmi.dev/work/splitflow)
+[Try the guided demo with fictional records](https://splitflow.zsyahmi.dev/?sample=1) · [Watch the walkthrough](https://zsyahmi.dev/work/splitflow)
 
 ### 02 · [Receipt-to-Form](https://github.com/syahmiharith/receipt-to-form)
 
@@ -22,7 +22,7 @@ A [validation upgrade](https://github.com/syahmiharith/receipt-to-form/commit/55
 
 ### 03 · [Inventory Request System](https://github.com/syahmiharith/inventory-request-system)
 
-Request supplies, approve them and issue stock. Approval leaves stock unchanged; issuance rechecks availability.
+Request supplies, approve them and issue stock. Approval leaves stock unchanged. Issuance rechecks availability.
 
 [Fulfillment tests](https://github.com/syahmiharith/inventory-request-system/blob/00d4dacec0d3265c3dfa14a8c4358f86b9653e2d/tests/integration/fulfill-request.test.ts) cover shortages, transaction rollback and repeat issuance.
 
@@ -30,7 +30,7 @@ Request supplies, approve them and issue stock. Approval leaves stock unchanged;
 
 ## Open source
 
-Merged contributions to [Career-Ops](https://github.com/career-ops-hq/career-ops):
+Merged contributions to [Career-Ops](https://github.com/career-ops-hq/career-ops)
 
 - [Codex workflow support · #41](https://github.com/career-ops-hq/career-ops/pull/41)
 - [Structured evaluation summaries · #444](https://github.com/career-ops-hq/career-ops/pull/444)
