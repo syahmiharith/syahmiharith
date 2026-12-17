@@ -1,80 +1,100 @@
-<picture>
+<p><picture>
   <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/banner-compact-dark.png">
   <source media="(max-width: 1000px)" srcset="assets/banner-compact-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <img alt="Zulsyahmi Zulkefli · Full-stack developer · Software for the everyday." width="100%" src="assets/banner-light.png">
-</picture>
+</picture></p>
 
-### I build full-stack applications for personal finance and operations.
+<h3>I build full-stack applications for personal finance and operations.</h3>
 
-Final-year Computer Science and Engineering student at Sungkyunkwan University. Available March 2027.
+<p>Final-year Computer Science and Engineering student at Sungkyunkwan University. Available March 2027.</p>
 
-**[Portfolio ↗](https://zsyahmi.dev)**　 **[LinkedIn ↗](https://www.linkedin.com/in/zsyahmi/)**
+<p><strong><a href="https://zsyahmi.dev">Portfolio&nbsp;↗</a>　 <a href="https://www.linkedin.com/in/zsyahmi/">LinkedIn&nbsp;↗</a></strong></p>
 
-<picture>
+<p><picture>
   <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/stack-compact-dark.png">
   <source media="(max-width: 1000px)" srcset="assets/stack-compact-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
   <img alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Supabase and Vitest" width="100%" src="assets/stack-light.png">
-</picture>
+</picture></p>
 
 ---
 
-<sub>**01　/　FEATURED PROJECT**</sub>
+<p><picture>
+  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/title-compact-dark.png">
+  <source media="(max-width: 1000px)" srcset="assets/title-compact-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.png">
+  <img width="100%" src="assets/title-light.png" alt="SplitFlow · Creator and Full-Stack Developer">
+</picture></p>
 
-# SplitFlow
+<p>I designed and built <strong>SplitFlow</strong> to track spending, plan purchases and split bills in one conversation. OpenAI interprets requests. TypeScript calculates balances. You approve each change before it’s saved.</p>
 
-**Creator & Full-Stack Developer**　 [Try the demo ↗](https://splitflow.zsyahmi.dev/?sample=1)　 [Case study ↗](https://zsyahmi.dev/work/splitflow)
+<p><strong><a href="https://splitflow.zsyahmi.dev/?sample=1">Try&nbsp;the&nbsp;demo&nbsp;↗</a>　 <a href="https://zsyahmi.dev/work/splitflow">Case&nbsp;study&nbsp;↗</a></strong></p>
 
-Can I afford this and still pay my bills? SplitFlow checks the budget, shows what’s at risk and lets you record expenses in chat. OpenAI interprets requests. TypeScript calculates what you can spend. You approve each change.
-
-<a href="https://splitflow.zsyahmi.dev/?sample=1">
-<picture>
+<p><a href="https://splitflow.zsyahmi.dev/?sample=1"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lunch-dark.png">
   <source media="(max-width: 600px)" srcset="assets/lunch-light.png">
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/splitflow-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/splitflow-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/splitflow-dark.gif">
   <img alt="Guided demo with fictional records. Review a $12.50 lunch before saving it against an $80 food budget." width="100%" src="assets/splitflow-light.gif">
-</picture>
-</a>
+</picture></a></p>
 
-<picture>
-  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/results-compact-dark.png">
-  <source media="(max-width: 1000px)" srcset="assets/results-compact-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.png">
-  <img alt="60% less time to open 6,567 transactions in a local desktop comparison, from 4.71 to 1.89 seconds. 58,663 records tested across 214 CSV files. Nine of nine local concurrency and retry trials saved exactly one expense each." width="100%" src="assets/results-light.png">
-</picture>
+<p><picture>
+  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/stats-compact-dark.png">
+  <source media="(max-width: 1000px)" srcset="assets/stats-compact-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
+  <img width="100%" src="assets/stats-light.png" alt="60% less time to open 6,567 rows on a local desktop, from 4.71 to 1.89 seconds. Tested 58,663 records across 214 CSVs, including 6,567 bank, 8,896 retail and 43,200 simulated records. One expense saved in each of nine concurrency and retry trials.">
+</picture></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<details><summary><strong>How SplitFlow works</strong></summary>
 
-**[02 · Receipt-to-Form ↗](https://zsyahmi.dev/work/receipt-to-form)**
+<p>Questions leave records unchanged. For a new expense, the app shows a preview and waits for approval.</p>
 
-<a href="https://zsyahmi.dev/work/receipt-to-form"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/receipt-to-form-dark.png">  <img alt="Two sample receipts ready for review" width="100%" src="assets/receipt-to-form-light.png"></picture></a>
+<p><picture>
+  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/arch-compact-dark.png">
+  <source media="(max-width: 1000px)" srcset="assets/arch-compact-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/arch-dark.png">
+  <img width="100%" src="assets/arch-light.png" alt="React and Next.js → OpenAI → TypeScript → approval → PostgreSQL">
+</picture></p>
 
-Check Gemini’s results against the receipt. Export CSV or JSON.
+<p>I added revision checks to catch stale approvals and idempotency keys to prevent duplicate saves in Supabase PostgreSQL. In local tests, 33 read-only requests left the ledger unchanged.</p>
 
-**[Demo ↗](https://receipt.zsyahmi.dev/)**　 **[Source ↗](https://github.com/syahmiharith/receipt-to-form)**
-
-</td>
-<td width="50%" valign="top">
-
-**[03 · Inventory Request System ↗](https://zsyahmi.dev/work/inventory-request-system)**
-
-<a href="https://zsyahmi.dev/work/inventory-request-system"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/inventory-request-system-dark.png">  <img alt="Available inventory and stock warnings" width="100%" src="assets/inventory-request-system-light.png"></picture></a>
-
-Issue supplies and update stock and audit history in one transaction.
-
-**[Demo ↗](https://inventory.zsyahmi.dev/)**　 **[Source ↗](https://github.com/syahmiharith/inventory-request-system)**
-
-</td>
-</tr>
-</table>
+</details>
 
 ---
 
-<sub>**OPEN SOURCE　/　CAREER-OPS**</sub>
+<p><a href="https://zsyahmi.dev/work/receipt-to-form"><picture>
+  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/receipt-compact-dark.png">
+  <source media="(max-width: 1000px)" srcset="assets/receipt-compact-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/receipt-dark.png">
+  <img width="100%" src="assets/receipt-light.png" alt="02 · Receipt-to-Form. I used Gemini to extract receipt fields for review against the original and export to CSV or JSON.">
+</picture></a></p>
 
-[**#41 · Codex workflow support**](https://github.com/career-ops-hq/career-ops/pull/41) · Merged　　 [**#444 · Structured YAML reports**](https://github.com/career-ops-hq/career-ops/pull/444) · Merged
+<p><strong><a href="https://receipt.zsyahmi.dev/">Demo&nbsp;↗</a>　 <a href="https://zsyahmi.dev/work/receipt-to-form">Case&nbsp;study&nbsp;↗</a>　 <a href="https://github.com/syahmiharith/receipt-to-form">Source&nbsp;↗</a></strong></p>
+
+<p><a href="https://zsyahmi.dev/work/inventory-request-system"><picture>
+  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/stock-compact-dark.png">
+  <source media="(max-width: 1000px)" srcset="assets/stock-compact-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stock-dark.png">
+  <img width="100%" src="assets/stock-light.png" alt="03 · Inventory Request System. I built a system that flags shortages and updates stock and audit history in one transaction when issuing items.">
+</picture></a></p>
+
+<p><strong><a href="https://inventory.zsyahmi.dev/">Demo&nbsp;↗</a>　 <a href="https://zsyahmi.dev/work/inventory-request-system">Case&nbsp;study&nbsp;↗</a>　 <a href="https://github.com/syahmiharith/inventory-request-system">Source&nbsp;↗</a></strong></p>
+
+---
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.png">
+  <img width="100%" src="assets/oss-light.png" alt="Open source · Career-Ops">
+</picture></p>
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.png">
+  <img width="80" src="assets/merged-light.png" alt="Merged">
+</picture>　<strong><a href="https://github.com/career-ops-hq/career-ops/pull/41">#41 · Codex workflows</a></strong><br>I added a setup guide and an upgrade script for Codex users.</p>
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.png">
+  <img width="80" src="assets/merged-light.png" alt="Merged">
+</picture>　<strong><a href="https://github.com/career-ops-hq/career-ops/pull/444">#444 · YAML reports</a></strong><br>I added YAML reports, kept the Markdown parser working and included a self-test.</p>
