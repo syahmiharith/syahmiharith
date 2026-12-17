@@ -85,6 +85,8 @@
 ---
 
 <p><picture>
+  <source media="(max-width: 1000px) and (prefers-color-scheme: dark)" srcset="assets/oss-compact-dark.png">
+  <source media="(max-width: 1000px)" srcset="assets/oss-compact-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.png">
   <img width="100%" src="assets/oss-light.png" alt="Open source · Career-Ops">
 </picture></p>
